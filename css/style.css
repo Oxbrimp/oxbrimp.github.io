@@ -8,6 +8,8 @@
     --header-background: #fff3d2;
     --accent: #cc5200;
     --h1-color: #66baff;
+    --settings_custom_h1 : #cc5200;
+    --settings_custom : #f3985b;
     --loop-set: linear-gradient(270deg, #ff0000, #ff8800, #00aeff, #0088ff);
 
 }
@@ -19,6 +21,8 @@
     --header-background: #16161D; /* beloved Eigengrau */
     --accent: #66baff;
     --h1-color: #a9ebe5;
+    --settings_custom_h1 : #ffffff;
+    --settings_custom : #e4e4e4;
     --loop-set: linear-gradient(270deg, #4400ff, #9d69ff, #83265c, #bd57b8);
 }
 
@@ -99,6 +103,7 @@ a {
 }
 
 
+
 /*
 h1 {
     color: #7fc481
@@ -111,6 +116,51 @@ footer {
     padding: 15px
     /*margin-top : 200px*/
     /*color : #7e8f92;*/
+}
+
+
+select {
+    background-color : #404050;
+    border-radius: 18px;  /*Squircle my beloved*/
+    corner-shape: squircle;
+    cursor : pointer;
+    padding : 8px 16px;
+    color : white;
+    border : none;
+
+    transition: background-color 0.2s ease-in-out,
+                transform 0.2s ease;
+}
+
+
+.settings_custom {
+    color: var(--settings_custom);
+}
+.settings_custom_h {
+    color: var(--settings_custom_h1);
+}
+
+
+.button {
+    background-color : #404050;
+    border-radius: 18px;  /*Squircle my beloved*/
+    corner-shape: squircle;
+    cursor : pointer;
+    padding : 15px 32px;
+    color : white;
+    border : none;
+
+    transition: background-color 0.2s ease-in-out,
+                transform 0.2s ease;
+}
+
+.button:hover {
+    background-color : #555563;
+    transform : translateY(-2xp);
+}
+
+.button:active {
+    transform : scale(0.97);
 }
 
 
