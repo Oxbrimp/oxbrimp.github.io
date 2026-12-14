@@ -9,7 +9,7 @@
     --accent: #cc5200;
     --h1-color: #66baff;
     --settings_custom_h1 : #cc5200;
-    --settings_custom : #f3985b;
+    --settings_custom : #ac4500;
     --loop-set: linear-gradient(270deg, #ff0000, #ff8800, #00aeff, #0088ff);
 
 }
@@ -43,11 +43,58 @@
 }
 
 
-
+/*HTML RELEVANT*/
 html
 {
+    margin: 0;
     font-size : var(--font-size)
+    /*font-family: */
 }
+
+.container
+{
+    display: flex;
+    gap: 0.625%;
+}
+
+    /*HREF 'a' tag*/
+a
+{
+    flex: 1;
+    text-decoration: none;
+    outline-color: transparent;
+    /*background: #555563;*/  /*Textbox Background Colour*/
+    text-align: center;
+    line-height: 3;
+    color: black; /*TEXT COLOUR*/
+    background-color : #404050; /*TEMP*/
+
+    border-radius: 18px;
+    cursor : pointer;
+
+
+
+}
+
+a:link, a:visited
+{
+    color : white;
+}
+
+a:hover
+{
+    background-color: #505065;
+    transform : scale(0.95);
+}
+
+a:active
+{
+    transform : scale(0.90);
+}
+
+/*              */
+
+
 
 
 h1 {
@@ -61,6 +108,8 @@ h1 {
 
     animation: gradient-animation 30s ease infinite;
 }
+
+
 
 
 @keyframes gradient-animation {
