@@ -2,7 +2,8 @@
 /* !!!!! Presets / Variables !!!!! */
 
 /* Sunrise Theme */
-[data-theme="light"]{
+[data-theme="light"]
+{
     --background: #fff3d2;
     --foreground: #222222;
     --header-background: #fff3d2;
@@ -15,7 +16,8 @@
 }
 
 /* Twilight Theme */
-[data-theme="dark"] {
+[data-theme="dark"]
+{
     --background: #16161D;
     --foreground: #404050;
     --header-background: #16161D; /* beloved Eigengrau */
@@ -83,7 +85,7 @@ a:link, a:visited
 
 a:hover
 {
-    background-color: #505065;
+    background-color: var(--h1-color);
     transform : scale(0.95);
 }
 
@@ -92,12 +94,18 @@ a:active
     transform : scale(0.90);
 }
 
+a {
+    color: var(--accent)
+}
+
+
 /*              */
 
 
 
 
-h1 {
+h1 
+{
     background: var(--loop-set);
 
     background-size: 400% 400%;
@@ -127,7 +135,8 @@ h1 {
 }
 
 
-body {
+body 
+{
     /*background-color: #16161D; Eigengrau */
     background-color: var(--background);
     color : var(--foreground);
@@ -136,20 +145,19 @@ body {
     font-size : 1rem;
 }
 
-header{
+header
+{
     background-color: var(--header-background);
     padding: 20px;
     margin-top : 100px;
 }
 
-nav {
+nav 
+{
     background-color : var(--header-background);
     padding: 15px;
 }
 
-a {
-    color: var(--accent)
-}
 
 
 
@@ -160,7 +168,8 @@ h1 {
 }
 */
 
-footer {
+footer 
+{
     background-color: var(--header-background);
     padding: 15px
     /*margin-top : 200px*/
@@ -168,7 +177,8 @@ footer {
 }
 
 
-select {
+select 
+{
     background-color : #404050;
     border-radius: 18px;  /*Squircle my beloved*/
     corner-shape: squircle;
@@ -182,15 +192,18 @@ select {
 }
 
 
-.settings_custom {
+.settings_custom 
+{
     color: var(--settings_custom);
 }
-.settings_custom_h {
+.settings_custom_h 
+{
     color: var(--settings_custom_h1);
 }
 
 
-.button {
+.button 
+{
     background-color : #404050;
     border-radius: 18px;  /*Squircle my beloved*/
     corner-shape: squircle;
@@ -203,12 +216,14 @@ select {
                 transform 0.2s ease;
 }
 
-.button:hover {
+.button:hover 
+{
     background-color : #555563;
     transform : translateY(-2xp);
 }
 
-.button:active {
+.button:active 
+{
     transform : scale(0.97);
 }
 
